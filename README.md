@@ -1,1 +1,2 @@
 # politica-privacidade-pbl-appmax
+Este repositório foi criado para simular uma política de privacidade fictícia com o intuito de integrar a API do WhatsApp via developers.facebook para concluir o Projeto Entre Trilhas do programa de ensino Geração Caldeira.
